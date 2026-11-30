@@ -13,9 +13,7 @@ include "../../Controller/RegistrationController.php";
     </head>
     <body>
         <h1>PHP Form Validation Example</h1>
-
-        <!-- <p class="error">* required field</p> -->
-
+        
         <form method="post" action="" novalidate>
             <label for="Name">Name:</label>
             <input type="text" id="Name" name="Name" value="<?php echo htmlspecialchars($Name); ?>">
